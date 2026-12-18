@@ -1,0 +1,10 @@
+{
+  "tipo": "reembolso",
+  "id_venda": "M110",
+  "data_evento": "28/11/2030 10:15",
+  "oferta": "Trilha Pro",
+  "cliente": {
+    "nome": "Camila Pires",
+    "email": "camila.pires@example.invalid"
+  }
+}

@@ -1,0 +1,13 @@
+id_venda,data,email_compra,plataforma,oferta,status
+M101,2030-11-20,beatriz.lopes@example.invalid,A,Trilha Pro,aprovada
+M102,2030-11-20,mateus.ribeiro@example.invalid,B,Trilha Pro Parcelada,aprovada
+M103,2030-11-21,renata.farias@example.invalid,A,Trilha Pro,reembolsada
+M104,2030-11-22,andre.nunes@example.invalid,C,Trilha Pro,aprovada
+M105,2030-11-23,lara.melo@example.invalid,A,Campanha Especial,aprovada
+M106,2030-11-23,caio.reis@example.invalid,B,Campanha Especial,aprovada
+M107,2030-11-24,sofia.azevedo@example.invalid,A,Trilha Pro Parcelada,aprovada
+M108,2030-11-24,natalia.duarte@example.invalid,C,Campanha Especial,aprovada
+M109,2030-11-25,rafael.moraes@example.invalid,A,Trilha Pro,aprovada
+M110,2030-11-25,camila.pires@example.invalid,B,Trilha Pro,reembolsada
+M111,2030-11-26,luiza.freitas@example.invalid,A,Trilha Pro Parcelada,aprovada
+M112,2029-11-10,hugo.bastos@example.invalid,A,Trilha Pro,aprovada
