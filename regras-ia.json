@@ -1,0 +1,72 @@
+{
+  "offer": [
+    "O pagamento foi aprovado",
+    "Falta a regra da oferta",
+    "Confirmar grupo e duração com a operação",
+    "sua compra foi aprovada",
+    "vamos verificar a regra da oferta antes de confirmar sua entrada no grupo"
+  ],
+  "failed": [
+    "A compra está válida",
+    "A comunidade não confirmou a inclusão",
+    "Repetir apenas a inclusão pendente e conferir o grupo",
+    "seu pagamento está confirmado",
+    "vamos conferir a inclusão no grupo e avisar quando a entrada estiver confirmada"
+  ],
+  "refund": [
+    "A compra foi reembolsada",
+    "O grupo ainda consta no cadastro",
+    "Verificar outras matrículas e preservar o acesso até a revisão",
+    "seu reembolso está registrado",
+    "vamos verificar se outra matrícula mantém seu acesso antes de alterar o grupo"
+  ],
+  "expired": [
+    "A validade desta compra terminou",
+    "Há um acesso posterior e a amostra é parcial",
+    "Investigar possível renovação sem retirar o acesso",
+    "precisamos conferir se houve renovação da sua matrícula",
+    "vamos consultar o histórico antes de qualquer alteração no seu acesso"
+  ],
+  "identity": [
+    "A compra e o perfil usam e-mails diferentes",
+    "A titularidade ainda não foi comprovada",
+    "Pedir a confirmação de ambos os endereços sem vincular as contas",
+    "precisamos confirmar quais e-mails você usa para a compra e para as aulas",
+    "vamos orientar a verificação das duas contas sem alterar seu cadastro"
+  ],
+  "investigate": [
+    "O perfil aparece na comunidade",
+    "As vendas disponíveis não comprovam a situação da matrícula",
+    "Consultar o histórico completo e manter o grupo",
+    "encontramos seu perfil na comunidade",
+    "vamos consultar o histórico da sua matrícula antes de qualquer alteração"
+  ],
+  "activation": [
+    "O perfil já está no grupo",
+    "A primeira entrada ainda não foi registrada",
+    "Oferecer ajuda com o primeiro acesso sem criar outra matrícula",
+    "seu perfil já aparece no grupo Alunos",
+    "podemos ajudar você a entrar pela primeira vez e encontrar as aulas"
+  ],
+  "protected": [
+    "Há outro direito ativo",
+    "A matrícula adicional mantém o grupo",
+    "Preservar a participação",
+    "outra matrícula válida mantém seu acesso",
+    "você pode continuar usando seu perfil de sempre"
+  ],
+  "removed": [
+    "A compra foi reembolsada",
+    "A saída do grupo foi confirmada após revisão",
+    "Informar que o perfil foi preservado",
+    "a saída do grupo foi confirmada após a revisão do reembolso",
+    "seu cadastro foi preservado"
+  ],
+  "ok": [
+    "Há um direito vigente",
+    "A comunidade confirmou o grupo",
+    "Orientar a entrada pelo perfil já cadastrado",
+    "sua participação no grupo Alunos está confirmada",
+    "se precisar de ajuda para entrar, conte com a equipe"
+  ]
+}

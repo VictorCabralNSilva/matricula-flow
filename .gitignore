@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/
+*.gguf
+.env
+.env.*
+*.log
+node_modules/
+llama-portable/
+*.zip
+.DS_Store
